@@ -1,0 +1,49 @@
+descripcion,capitulo,pred_embeddings,prob_1,segunda_opcion,prob_2,va_a_revision,pred_tfidf_palabras,pred_tfidf_letras
+"Calamar gigante (Dosidicus gigas) congelado, tubos limpios, cajas de 20 kg",03,03,0.875,07,0.043,False,03,03
+FILETES DE TRUCHA ARCO IRIS REFRIGERADOS,03,03,0.876,84,0.08,False,03,03
+Langostino vannamei entero congelado talla 40/50,03,03,0.905,07,0.053,False,03,03
+"Frozen squid rings, raw",03,03,0.959,20,0.017,False,03,03
+Esparrago verde fresco calibre standard en cajas de 5 kg,07,07,0.729,08,0.229,False,07,07
+ONION YELLOW GRANEX SACOS 25 KG,07,07,0.788,09,0.097,False,07,07
+Arvejas verdes congeladas sin cocer IQF,07,07,0.866,08,0.101,False,07,07
+Cebollas blancas frescas,07,08,0.616,07,0.38,True,08,07
+"Paltas variedad Hass frescas, calibre 20, cajas de 4 kg",08,08,0.957,07,0.034,False,08,08
+Blueberries fresh organic 6 oz,08,08,0.952,09,0.042,False,08,08
+Uvas de mesa frescas variedad Sweet Globe,08,08,0.911,07,0.029,False,08,08
+Mango Kent fresco con tratamiento hidrotermico,08,08,0.892,09,0.032,False,08,08
+"Café arábica verde en grano, sacos de 69 kg",09,09,0.97,08,0.012,False,09,09
+PIMIENTA NEGRA ENTERA,09,09,0.978,84,0.008,False,09,09
+Curcuma longa seca en polvo,09,09,0.836,62,0.073,False,09,09
+Coffee green beans specialty grade,09,09,0.852,84,0.055,False,09,09
+Esparragos blancos en conserva en latas de 800 g,20,20,0.986,07,0.01,False,20,20
+Jugo de maracuya concentrado congelado en tambores,20,20,0.837,03,0.127,False,20,20
+"Corazones de alcachofa en salsa, frascos de vidrio",20,20,0.967,61,0.01,False,20,20
+"French fries frozen, pre-fried, 2.5 kg bags",20,20,0.971,07,0.009,False,20,20
+Harina de pescado super prime 68% proteina en sacos,23,23,0.984,09,0.003,False,23,23
+Alimento extruido para trucha 45% proteina,23,23,0.986,84,0.004,False,23,23
+SOYBEAN MEAL 46% PROTEIN BULK,23,23,0.984,61,0.005,False,23,23
+Alimento balanceado para gatos,23,23,0.999,84,0.0,False,23,23
+Concentrado de cobre con contenido de oro y plata,26,26,0.997,84,0.001,False,26,26
+ZINC CONCENTRATES IN BULK,26,26,0.992,20,0.007,False,26,26
+Concentrado de plomo argentifero,26,26,0.985,20,0.006,False,26,26
+Molybdenum concentrate in big bags,26,26,0.987,20,0.008,False,26,26
+Polos de algodon pima tejido jersey para niño,61,62,0.524,61,0.455,True,61,61
+Sweater de alpaca tejido de punto para mujer,61,61,0.992,62,0.007,False,61,61
+Medias de algodon para hombre,61,62,0.536,61,0.433,True,61,61
+Knitted cotton polo shirts,61,61,0.997,62,0.003,False,61,61
+Camisas de algodon tejido plano manga larga para hombre,62,62,0.984,61,0.014,False,62,62
+Jeans denim para mujer,62,62,0.983,23,0.01,False,62,62
+Blusas de lino para dama,62,62,0.981,23,0.012,False,62,62
+Woven cotton trousers for men,62,62,0.942,61,0.033,False,62,62
+Oro en bruto en barras para refinación,71,71,0.998,20,0.001,False,71,71
+Barras de plata refinada 99.9,71,71,0.998,20,0.001,False,71,71
+Aretes de plata 950 con turquesa,71,71,0.676,84,0.127,True,71,71
+Gold dore bars,71,71,1.0,84,0.0,False,71,71
+Bomba sumergible para pozo de agua,84,84,0.721,23,0.109,False,84,84
+Motor diesel para grupo electrogeno,84,84,0.815,85,0.149,False,84,84
+Computadora portatil 14 pulgadas 8 GB RAM,84,84,0.973,85,0.014,False,84,84
+Refrigeradora no frost de 300 litros,84,84,0.972,85,0.014,False,84,84
+Motor electrico de 10 HP trifasico,85,85,0.998,84,0.002,False,85,85
+Cable de cobre aislado para baja tension,85,85,0.589,84,0.254,True,85,85
+Paneles solares monocristalinos de 450 W,85,85,0.479,84,0.247,True,85,85
+Horno microondas de 25 litros,85,85,0.946,84,0.043,False,85,85
